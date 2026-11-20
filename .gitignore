@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+capturas_backup/
+autocaptura.log
+progreso.json
+config_autocaptura.json
+.backups/
+.pytest_cache/
