@@ -10,3 +10,12 @@ progreso.json
 config_autocaptura.json
 .backups/
 .pytest_cache/
+# Security hygiene
+.env
+.env.*
+!.env.example
+**/.backups/
+*.bak*
+*.pyc
+*.db
+*.sqlite*

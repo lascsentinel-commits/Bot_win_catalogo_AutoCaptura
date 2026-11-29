@@ -2,6 +2,7 @@
 
 from dataclasses import dataclass
 from typing import Any, Dict, List, Optional, Tuple
+from urllib.parse import urlparse
 
 import requests
 
@@ -48,7 +49,10 @@ class CatalogClient:
     """Cliente HTTP para consultar colecciones, abrir en UGS y guardar capturas."""
 
     def __init__(self, base_url: str = "http://127.0.0.1:8090", timeout: float = 15.0):
-        self.base_url = base_url.rstrip("/")
+        parsed = urlparse((base_url or "").strip())
+        if parsed.scheme not in ("http", "https") or not parsed.netloc:
+            raise ValueError(f"URL base inválida o esquema no permitido: {base_url!r}")
+        self.base_url = base_url.strip().rstrip("/")
         self.timeout = timeout
         self.session = requests.Session()
 
