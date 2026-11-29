@@ -3,5 +3,5 @@ pillow>=13.0.0
 requests>=2.33.0
 numpy>=1.24.0
 # Security constraints
-certifi>=2026.10.18
+certifi>=2026.11.20
 idna>=3.15
