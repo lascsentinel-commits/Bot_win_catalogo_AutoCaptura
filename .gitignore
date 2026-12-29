@@ -19,3 +19,7 @@ config_autocaptura.json
 *.pyc
 *.db
 *.sqlite*
+
+# Security hygiene (LASC Security Guardian)
+*.pem
+*.key
